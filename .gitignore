@@ -1,0 +1,23 @@
+# Build output
+build/
+*.o
+*.out
+a.out
+*.exe
+
+# Generated at runtime
+app.log
+*.log
+test_output.tmp
+
+# Debug artifacts
+*.dSYM/
+*.su
+*.pdb
+
+# Editor & OS junk
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
